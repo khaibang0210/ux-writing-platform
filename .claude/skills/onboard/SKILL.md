@@ -14,6 +14,7 @@ Mục tiêu: người chưa dùng bao giờ đi hết onboarding trong khoảng 
 3. Copy `products/_template/` sang `products/<slug>/`.
 4. Phỏng vấn theo nhóm. Mỗi lượt hỏi tối đa 3 câu, kèm ví dụ gợi ý cách trả lời. **Xong nhóm nào ghi file ngay nhóm đó**, không đợi đến cuối.
    - a. Sản phẩm → `product.md`: sản phẩm là gì, cho ai, giải quyết vấn đề gì, flow chính, đối thủ đã biết, nền tảng (mobile / web / cả hai), màu chủ đạo (mã hex).
+     Từ câu trả lời "cho ai", tách 1–3 nhóm người dùng chính → `personas.md` (PS-01 là nhóm chính). Mục nào người dùng không nói thì ghi `TODO`, không suy diễn.
    - b. Giọng → `voice.md`: cặp xưng hô, 3–5 tính từ mô tả giọng. Nếu người dùng khó mô tả, đề nghị họ dán 3–5 đoạn copy cũ (hoặc copy của thương hiệu họ thích), tự rút voice từ đó rồi hỏi xác nhận. Bảng tone theo ngữ cảnh: tự đề xuất dựa trên voice, người dùng chỉ cần sửa.
    - c. Format → `format.md`: giữ giới hạn ký tự mặc định hay chỉnh, định dạng tiền/ngày, ngôn ngữ.
    - d. Luật có sẵn → `rules.md` (nguồn: `người dùng cung cấp`) và `glossary.md` (thuật ngữ bắt buộc / cấm).
