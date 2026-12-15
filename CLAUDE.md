@@ -13,8 +13,8 @@ Repo này là platform viết UX writing cho nhiều sản phẩm. Mọi bối c
 |---|---|---|---|
 | Bắt đầu / thêm sản phẩm mới / cập nhật thông tin sản phẩm | `onboard` | `products/_template/*` | `products/<slug>/*`, `.active-product` |
 | Research sản phẩm tương tự, ra luật | `research` | `rules/global.md`, `products/<slug>/product.md`, `voice.md` | `products/<slug>/research.md`, `rules.md`, `glossary.md` |
-| Viết / sửa copy cho màn, flow, component | `write-copy` | `rules/global.md`, `products/<slug>/*` | `outputs/<slug>/` |
-| Viết cùng màn cho nhiều sản phẩm | `write-copy` (chế độ so sánh) | như trên, cho từng sản phẩm | `outputs/<slug>/`, `outputs/compare/` |
+| Viết / sửa copy cho màn, flow, component | `write-copy` | `rules/global.md`, `products/<slug>/*` | `outputs/<slug>/` (`.md` copy + `.html` wireframe) |
+| Viết cùng màn cho nhiều sản phẩm | `write-copy` (chế độ so sánh) | như trên, cho từng sản phẩm | `outputs/<slug>/`, `outputs/compare/` (`.md` + `.html`) |
 | Đổi sản phẩm đang làm | — | — | `.active-product` |
 | Thêm / sửa luật | — | — | `rules/global.md` (mọi sản phẩm) hoặc `products/<slug>/rules.md` (một sản phẩm) |
 
