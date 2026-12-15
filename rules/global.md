@@ -57,3 +57,7 @@ Nguồn: đặc thù tiếng Việt
 ## G-13 Trợ năng
 Link và nút không dùng "Bấm vào đây": chữ phải tự nói đích đến. Ô nhập phải có nhãn, không chỉ dựa vào placeholder.
 Nguồn: WCAG 2.2 — 2.4.4 Link Purpose, 3.3.2 Labels or Instructions
+
+## G-14 Đặt dấu thanh kiểu cũ
+Với "oa", "oe", "uy", dấu đặt ở chữ cái đầu: "hóa", "hủy", "thủy", "khỏe". Không viết "hoá", "huỷ", "thuỷ", "khoẻ".
+Nguồn: `products/haravan/glossary.md`, `products/grab/glossary.md` (16/12/2026)
