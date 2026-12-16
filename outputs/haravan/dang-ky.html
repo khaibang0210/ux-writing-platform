@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe — Haravan — Đăng ký</title>
+<style>
+  /* ponytail: màu chủ đạo chưa có trong products/haravan/*. Đổi 1 dòng khi có mã màu thật. */
+  :root { --brand: #1a5cff; --ink: #222; --muted: #777; --block: #d9d9d9; --line: #bbb; --err: #c62828; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px; font: 14px/1.4 system-ui, sans-serif; color: var(--ink); background: #f2f2f2; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .row { display: flex; gap: 32px; flex-wrap: wrap; align-items: flex-start; }
+  figure { margin: 0; }
+  figcaption { font-weight: 600; margin-bottom: 8px; }
+  .phone { position: relative; width: 320px; height: 692px; border: 10px solid #333; border-radius: 36px; background: #fff; padding: 40px 20px 20px; display: flex; flex-direction: column; overflow: hidden; }
+  .phone::before { content: ""; position: absolute; top: 8px; left: 50%; width: 90px; height: 18px; margin-left: -45px; border-radius: 10px; background: #333; }
+  .logo { width: 48px; height: 48px; border-radius: 12px; background: var(--block); margin-bottom: 16px; }
+  .art { height: 140px; border-radius: 12px; background: var(--block); margin: 24px 0; }
+  .back { width: 24px; height: 24px; border-radius: 6px; background: var(--block); margin-bottom: 16px; }
+  .title { font-size: 20px; font-weight: 700; margin: 0 0 8px; }
+  .desc { color: #555; margin: 0 0 16px; }
+  .field { margin-bottom: 12px; }
+  label { display: block; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+  input[type=text], input[type=tel], input[type=password] { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: #fafafa; font: inherit; }
+  .help { color: var(--muted); font-size: 12px; margin-top: 4px; }
+  .error input { border-color: var(--err); }
+  .msg { color: var(--err); font-size: 12px; margin-top: 4px; }
+  .check { display: flex; gap: 8px; font-size: 12px; margin: 4px 0 16px; }
+  .check input { margin: 2px 0 0; }
+  a { color: var(--brand); }
+  .spacer { flex: 1; }
+  .btn { width: 100%; height: 44px; border: 0; border-radius: 8px; background: var(--brand); color: #fff; font: 600 15px system-ui, sans-serif; }
+  .link { text-align: center; margin-top: 12px; font-size: 13px; }
+  .links { display: flex; justify-content: space-between; font-size: 13px; margin-top: 12px; }
+  .muted { color: var(--muted); }
+  .banner { border: 1px solid var(--err); color: var(--err); border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-bottom: 12px; }
+  .toast { position: absolute; left: 20px; right: 20px; bottom: 90px; background: #333; color: #fff; border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Haravan — Đăng ký (wireframe low-fi)</h1>
+<p class="meta">Copy lấy từ outputs/haravan/haravan-dang-ky.md. {…} là biến.</p>
+
+<div class="row">
+
+  <!-- Bước 1: mặc định -->
+  <figure>
+    <figcaption>1. Nhập thông tin</figcaption>
+    <div class="phone">
+      <div class="logo" aria-hidden="true"></div>
+      <h2 class="title">Tạo tài khoản Haravan</h2>
+      <p class="desc">Quản lý đơn hàng từ web, sàn, Facebook và cửa hàng ở một chỗ.</p>
+      <div class="field"><label for="a1">Họ tên</label><input id="a1" type="text" placeholder="Nguyễn Văn An"></div>
+      <div class="field"><label for="a2">Số điện thoại</label><input id="a2" type="tel" placeholder="0912 345 678"><div class="help">Dùng để đăng nhập và nhận mã OTP</div></div>
+      <div class="field"><label for="a3">Mật khẩu</label><input id="a3" type="password"><div class="help">Ít nhất 8 ký tự, gồm cả chữ và số</div></div>
+      <label class="check"><input type="checkbox"><span>Đồng ý với <a href="#">Điều khoản sử dụng</a> và <a href="#">Chính sách bảo mật</a> của Haravan</span></label>
+      <div class="spacer"></div>
+      <button class="btn" type="button">Tạo tài khoản</button>
+      <p class="link"><span class="muted">Đã có tài khoản?</span> <a href="#">Đăng nhập</a></p>
+    </div>
+  </figure>
+
+  <!-- Bước 1: lỗi -->
+  <figure>
+    <figcaption>1b. Nhập thông tin — trạng thái lỗi</figcaption>
+    <div class="phone">
+      <div class="banner" role="alert">Chúng tôi chưa tạo được tài khoản. Thử lại sau ít phút.</div>
+      <h2 class="title">Tạo tài khoản Haravan</h2>
+      <div class="field error"><label for="b1">Họ tên</label><input id="b1" type="text" aria-describedby="b1e"><div class="msg" id="b1e">Nhập họ tên để tạo tài khoản</div></div>
+      <div class="field error"><label for="b2">Số điện thoại</label><input id="b2" type="tel" value="091234" aria-describedby="b2e"><div class="msg" id="b2e">Số điện thoại cần đủ 10 số, bắt đầu bằng 0</div></div>
+      <div class="field error"><label for="b3">Mật khẩu</label><input id="b3" type="password" value="abc" aria-describedby="b3e"><div class="msg" id="b3e">Mật khẩu cần ít nhất 8 ký tự, gồm cả chữ và số</div></div>
+      <label class="check"><input type="checkbox"><span>Đồng ý với <a href="#">Điều khoản sử dụng</a> và <a href="#">Chính sách bảo mật</a> của Haravan</span></label>
+      <div class="msg" style="margin-top:-12px;margin-bottom:12px">Đồng ý với điều khoản để tạo tài khoản</div>
+      <div class="spacer"></div>
+      <button class="btn" type="button">Tạo tài khoản</button>
+      <p class="help">Lỗi khác (số đã đăng ký): Số điện thoại này đã có tài khoản. <a href="#">Đăng nhập</a> hoặc dùng số khác.</p>
+    </div>
+  </figure>
+
+  <!-- Bước 2: OTP -->
+  <figure>
+    <figcaption>2. Xác thực OTP</figcaption>
+    <div class="phone">
+      <div class="back" aria-hidden="true"></div>
+      <h2 class="title">Nhập mã OTP</h2>
+      <p class="desc">Chúng tôi đã gửi mã 6 số qua SMS đến {0912 345 678}.</p>
+      <div class="field"><label for="c1">Mã OTP</label><input id="c1" type="text" inputmode="numeric" maxlength="6"></div>
+      <div class="links"><span class="muted">Gửi lại mã sau {30} giây</span><a href="#">Đổi số điện thoại</a></div>
+      <div class="spacer"></div>
+      <button class="btn" type="button">Tiếp tục</button>
+    </div>
+  </figure>
+
+  <!-- Bước 2: lỗi + toast -->
+  <figure>
+    <figcaption>2b. Xác thực OTP — lỗi, gửi lại mã</figcaption>
+    <div class="phone">
+      <div class="back" aria-hidden="true"></div>
+      <h2 class="title">Nhập mã OTP</h2>
+      <p class="desc">Chúng tôi đã gửi mã 6 số qua SMS đến {0912 345 678}.</p>
+      <div class="field error"><label for="d1">Mã OTP</label><input id="d1" type="text" value="123456" aria-describedby="d1e"><div class="msg" id="d1e">Mã OTP chưa đúng. Kiểm tra tin nhắn và nhập lại.</div></div>
+      <p class="help">Khi mã hết hạn: <span style="color:var(--err)">Mã OTP đã hết hạn. Chọn Gửi lại mã để nhận mã mới.</span></p>
+      <div class="links"><a href="#">Gửi lại mã</a><a href="#">Đổi số điện thoại</a></div>
+      <div class="spacer"></div>
+      <div class="toast" role="status">Đã gửi mã mới đến {0912 345 678}</div>
+      <button class="btn" type="button">Tiếp tục</button>
+    </div>
+  </figure>
+
+  <!-- Bước 3 -->
+  <figure>
+    <figcaption>3. Đăng ký xong</figcaption>
+    <div class="phone">
+      <div class="art" aria-hidden="true"></div>
+      <h2 class="title">Tài khoản đã sẵn sàng</h2>
+      <p class="desc">Tạo cửa hàng để bắt đầu nhận đơn từ các kênh bán.</p>
+      <div class="spacer"></div>
+      <button class="btn" type="button">Tạo cửa hàng</button>
+    </div>
+  </figure>
+
+</div>
+</body>
+</html>
